@@ -6,7 +6,7 @@
 "use strict";
 
 /* Número de WhatsApp del negocio (10 dígitos, sin +52). Vacío = se ocultan CTA y envío. */
-const WHATSAPP_NUMBER = "5513339785";
+const WHATSAPP_NUMBER = "5641959130";
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
